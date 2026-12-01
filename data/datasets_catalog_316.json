@@ -2904,6 +2904,17 @@
     "health": "90 (A)"
   },
   {
+    "name": "Metal Korozyon ve Paslanma Tespiti (3 Sınıf)",
+    "slug": "metal-korozyon-ve-paslanma-tespiti-3-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/metal-korozyon-ve-paslanma-tespiti-3-sinif",
+    "tasks": "object-detection",
+    "image_count": 1695,
+    "annotation_count": 3204,
+    "class_count": 3,
+    "sample_classes": "black_rust, red_rust, yellow_rust",
+    "health": "100 (A)"
+  },
+  {
     "name": "İş Sahası Kask ve Ceket Uyumu (Güvenli, Güvensiz) Tespiti (4 Sınıf)",
     "slug": "is-sahasi-kask-ve-ceket-uyumu-guvenli-guvensiz-tespiti-4-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/is-sahasi-kask-ve-ceket-uyumu-guvenli-guvensiz-tespiti-4-sinif",
@@ -3100,17 +3111,6 @@
     "class_count": 15,
     "sample_classes": "benitoite, calcite, copper, cuprite, erythrite, gold, gypsum, halite, limonite, magnetite",
     "health": "100 (A)"
-  },
-  {
-    "name": "Mikroskobik Asbest Lifi ve İz Tespiti (4 Sınıf)",
-    "slug": "mikroskobik-asbest-lifi-ve-iz-tespiti-4-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/mikroskobik-asbest-lifi-ve-iz-tespiti-4-sinif",
-    "tasks": "object-detection",
-    "image_count": 1331,
-    "annotation_count": 9451,
-    "class_count": 4,
-    "sample_classes": "thick-dark-mark, thick-light-mark, thin-dark-mark, thin-light-mark",
-    "health": "90 (A)"
   },
   {
     "name": "Depo Forklift Araç Tespiti (1 Sınıf)",
