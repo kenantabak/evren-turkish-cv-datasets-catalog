@@ -506,6 +506,17 @@
     "health": "100 (A)"
   },
   {
+    "name": "FLIR Termal Kamera Yaya, Araç, Bisiklet ve Köpek Tespiti (4 Sınıf)",
+    "slug": "flir-termal-kamera-yaya-arac-bisiklet-ve-kopek-tespiti-4-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/flir-termal-kamera-yaya-arac-bisiklet-ve-kopek-tespiti-4-sinif",
+    "tasks": "object-detection",
+    "image_count": 13596,
+    "annotation_count": 84006,
+    "class_count": 4,
+    "sample_classes": "bicycle, car, dog, person",
+    "health": "100 (A)"
+  },
+  {
     "name": "Otomobil, Otobüs, Kamyon, Yaya ve Araç Plakası Tespiti (5 Sınıf)",
     "slug": "otomobil-otobus-kamyon-yaya-ve-arac-plakasi-tespiti-5-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/otomobil-otobus-kamyon-yaya-ve-arac-plakasi-tespiti-5-sinif",
@@ -1507,17 +1518,6 @@
     "health": "100 (A)"
   },
   {
-    "name": "İnşaat Sahası Kask ve Yelek Güvenlik Tespiti (3 Sınıf)",
-    "slug": "insaat-sahasi-kask-ve-yelek-guvenlik-tespiti-3-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/insaat-sahasi-kask-ve-yelek-guvenlik-tespiti-3-sinif",
-    "tasks": "object-detection",
-    "image_count": 5000,
-    "annotation_count": 25502,
-    "class_count": 3,
-    "sample_classes": "head, helmet, person",
-    "health": "100 (A)"
-  },
-  {
     "name": "Saha ve Laboratuvar Robotik Sistem Tespiti (3 Sınıf)",
     "slug": "saha-ve-laboratuvar-robotik-sistem-tespiti-3-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/saha-ve-laboratuvar-robotik-sistem-tespiti-3-sinif",
@@ -1526,6 +1526,17 @@
     "annotation_count": 53127,
     "class_count": 3,
     "sample_classes": "ball, robot_black, robot_yellow",
+    "health": "100 (A)"
+  },
+  {
+    "name": "İnşaat Sahası Kask ve Yelek Güvenlik Tespiti (3 Sınıf)",
+    "slug": "insaat-sahasi-kask-ve-yelek-guvenlik-tespiti-3-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/insaat-sahasi-kask-ve-yelek-guvenlik-tespiti-3-sinif",
+    "tasks": "object-detection",
+    "image_count": 5000,
+    "annotation_count": 25502,
+    "class_count": 3,
+    "sample_classes": "head, helmet, person",
     "health": "100 (A)"
   },
   {
@@ -2373,17 +2384,6 @@
     "annotation_count": 3322,
     "class_count": 64,
     "sample_classes": "Hoverkraft, LCAC, Rigid Hull Inflatable Boat, Shenandoah, Spruance, cargo, cruise, ferry, fishing_boat, foreignmilitary_china_type022",
-    "health": "90 (A)"
-  },
-  {
-    "name": "Market Rafı ve Perakende Ürün Tespiti (20 Sınıf)",
-    "slug": "market-rafi-ve-perakende-urun-tespiti-20-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/market-rafi-ve-perakende-urun-tespiti-20-sinif",
-    "tasks": "object-detection",
-    "image_count": 2611,
-    "annotation_count": 3624,
-    "class_count": 20,
-    "sample_classes": "Chocolatechip cookie, Coca Cola Can 250ml, Fanta 500ml, Lays Masala, Lifebuoy Soap, Meezan Ultra Rich Tea 190g, Oreo Biscuit Half Roll, Pocari Sweat, Roma Kelapa, Sunsilk Shampoo 160ml",
     "health": "90 (A)"
   },
   {
@@ -4653,6 +4653,17 @@
     "health": "90 (A)"
   },
   {
+    "name": "Termal Kamera İnsan ve Köpek Tespiti (2 Sınıf)",
+    "slug": "termal-kamera-insan-ve-kopek-tespiti-2-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/termal-kamera-insan-ve-kopek-tespiti-2-sinif",
+    "tasks": "object-detection",
+    "image_count": 203,
+    "annotation_count": 257,
+    "class_count": 2,
+    "sample_classes": "dog, person",
+    "health": "100 (A)"
+  },
+  {
     "name": "Endüstriyel Kişisel Koruyucu Donanım (KKD) Tespiti (4 Sınıf)",
     "slug": "endustriyel-kisisel-koruyucu-donanim-kkd-tespiti-4-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/endustriyel-kisisel-koruyucu-donanim-kkd-tespiti-4-sinif",
@@ -4936,17 +4947,6 @@
     "annotation_count": 6219,
     "class_count": 2,
     "sample_classes": "red, white",
-    "health": "90 (A)"
-  },
-  {
-    "name": "Şehir İçi Araba, Bisiklet, Motosiklet ve Yaya Tespiti (4 Sınıf)",
-    "slug": "sehir-ici-araba-bisiklet-motosiklet-ve-yaya-tespiti-4-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/sehir-ici-araba-bisiklet-motosiklet-ve-yaya-tespiti-4-sinif",
-    "tasks": "object-detection",
-    "image_count": 100,
-    "annotation_count": 405,
-    "class_count": 4,
-    "sample_classes": "araba, bisiklet, motosiklet, yaya",
     "health": "90 (A)"
   },
   {
