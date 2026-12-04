@@ -374,6 +374,17 @@
     "health": "90 (A)"
   },
   {
+    "name": "El Aletleri ve Atölye Ekipmanı Tespiti (10 Sınıf)",
+    "slug": "el-aletleri-ve-atolye-ekipmani-tespiti-10-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/el-aletleri-ve-atolye-ekipmani-tespiti-10-sinif",
+    "tasks": "object-detection",
+    "image_count": 13736,
+    "annotation_count": 18412,
+    "class_count": 10,
+    "sample_classes": "Adson_forceps, Allis_tissue_forceps, Babcock_tissue_forceps, Debakey_forceps, Debakey_needle_holder, Gillies_dissector, Hemostat, Mayo_needle_holder, Mayo_scissors, Potts_smith_forceps",
+    "health": "100 (A)"
+  },
+  {
     "name": "Tarımsal Zararlı ve Faydalı Böcek Türleri Çok Sınıflı Nesne Tespiti (21 Sınıf)",
     "slug": "tarimsal-zararli-ve-faydali-bocek-turleri-cok-sinifli-nesne-tespiti-21-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/tarimsal-zararli-ve-faydali-bocek-turleri-cok-sinifli-nesne-tespiti-21-sinif",
@@ -537,17 +548,6 @@
     "class_count": 8,
     "sample_classes": "Alligator Cracking, Longitudinal Crack, Pothole, Rutting, Transverse Crack, bleeding, raveling, stripping",
     "health": "100 (A)"
-  },
-  {
-    "name": "Saha İş Eldiveni Kullanım ve İhlal Tespiti (3 Sınıf)",
-    "slug": "saha-is-eldiveni-kullanim-ve-ihlal-tespiti-3-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/saha-is-eldiveni-kullanim-ve-ihlal-tespiti-3-sinif",
-    "tasks": "object-detection",
-    "image_count": 10926,
-    "annotation_count": 22269,
-    "class_count": 3,
-    "sample_classes": "glove, glove_not_worn, no_glove",
-    "health": "90 (A)"
   },
   {
     "name": "Elma Yaprağı Hastalıkları ve Pas Lekesi Tespiti — Plant Pathology (3 Sınıf)",
@@ -966,17 +966,6 @@
     "class_count": 9,
     "sample_classes": "BJT, LED, burnt, capacitor, cracked, faded, missing-leg, resistor, rust",
     "health": "100 (A)"
-  },
-  {
-    "name": "Tatlı Su ve Deniz Balığı Türleri Taksonomik Tespiti (30 Sınıf)",
-    "slug": "tatli-su-ve-deniz-baligi-turleri-taksonomik-tespiti-30-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/tatli-su-ve-deniz-baligi-turleri-taksonomik-tespiti-30-sinif",
-    "tasks": "object-detection",
-    "image_count": 7290,
-    "annotation_count": 6746,
-    "class_count": 30,
-    "sample_classes": "Abramis brama, Acipenseridae, Anguilla anguilla, Aspius aspius, Barbus barbus, Blicca bjoerkna, Carassius carassius, Carassius gibelio, Ctenopharyngodon idella, Cyprinus carpio",
-    "health": "90 (A)"
   },
   {
     "name": "Tatlı Su ve Deniz Balığı Türleri Taksonomik Tespiti (30 Sınıf)",
@@ -2365,6 +2354,28 @@
     "health": "100 (A)"
   },
   {
+    "name": "Gemi ve Deniz Aracı Tespiti (1 Sınıf)",
+    "slug": "gemi-ve-deniz-araci-tespiti-1-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/gemi-ve-deniz-araci-tespiti-1-sinif",
+    "tasks": "object-detection",
+    "image_count": 2174,
+    "annotation_count": 5629,
+    "class_count": 1,
+    "sample_classes": "ship",
+    "health": "100 (A)"
+  },
+  {
+    "name": "Gemi ve Deniz Aracı Tespiti (1 Sınıf)",
+    "slug": "gemi-ve-deniz-araci-tespiti-1-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/gemi-ve-deniz-araci-tespiti-1-sinif",
+    "tasks": "object-detection",
+    "image_count": 2174,
+    "annotation_count": 5629,
+    "class_count": 1,
+    "sample_classes": "ship",
+    "health": "100 (A)"
+  },
+  {
     "name": "Yüksek Gerilim İzolatör Yüzey Kirliliği ve Kırık Disk Tespiti (7 Sınıf)",
     "slug": "yuksek-gerilim-izolator-yuzey-kirliligi-ve-kirik-disk-tespiti-7-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/yuksek-gerilim-izolator-yuzey-kirliligi-ve-kirik-disk-tespiti-7-sinif",
@@ -2725,17 +2736,6 @@
     "annotation_count": 6639,
     "class_count": 2,
     "sample_classes": "Car, Truck",
-    "health": "90 (A)"
-  },
-  {
-    "name": "Havalimanı Apron ve Yer Hizmetleri Araçları Tespiti (10 Sınıf)",
-    "slug": "havalimani-apron-ve-yer-hizmetleri-araclari-tespiti-10-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/havalimani-apron-ve-yer-hizmetleri-araclari-tespiti-10-sinif",
-    "tasks": "object-detection",
-    "image_count": 1402,
-    "annotation_count": 18762,
-    "class_count": 10,
-    "sample_classes": "aircraft, baggage, bus, conveyor, fire truck, followme, oiltruck, stair, tractor, truck",
     "health": "90 (A)"
   },
   {
@@ -4235,17 +4235,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "Şehir İçi Araba, Bisiklet, Motosiklet ve Yaya Tespiti (4 Sınıf)",
-    "slug": "sehir-ici-araba-bisiklet-motosiklet-ve-yaya-tespiti-4-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/sehir-ici-araba-bisiklet-motosiklet-ve-yaya-tespiti-4-sinif",
-    "tasks": "object-detection",
-    "image_count": 100,
-    "annotation_count": 405,
-    "class_count": 4,
-    "sample_classes": "araba, bisiklet, motosiklet, yaya",
-    "health": "100 (A)"
-  },
-  {
     "name": "Çalışma Masası Klavye ve Fare Çevre Birimi Tespiti (2 Sınıf)",
     "slug": "calisma-masasi-klavye-ve-fare-cevre-birimi-tespiti-2-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/calisma-masasi-klavye-ve-fare-cevre-birimi-tespiti-2-sinif",
@@ -4254,6 +4243,17 @@
     "annotation_count": 85,
     "class_count": 2,
     "sample_classes": "Mouse, keyboard",
+    "health": "100 (A)"
+  },
+  {
+    "name": "Şehir İçi Araba, Bisiklet, Motosiklet ve Yaya Tespiti (4 Sınıf)",
+    "slug": "sehir-ici-araba-bisiklet-motosiklet-ve-yaya-tespiti-4-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/sehir-ici-araba-bisiklet-motosiklet-ve-yaya-tespiti-4-sinif",
+    "tasks": "object-detection",
+    "image_count": 100,
+    "annotation_count": 405,
+    "class_count": 4,
+    "sample_classes": "araba, bisiklet, motosiklet, yaya",
     "health": "100 (A)"
   },
   {
