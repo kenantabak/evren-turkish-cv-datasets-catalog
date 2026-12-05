@@ -319,6 +319,17 @@
     "health": "90 (A)"
   },
   {
+    "name": "Şantiye İş Güvenliği ve KKD İhlal Tespiti (11 Sınıf)",
+    "slug": "santiye-is-guvenligi-ve-kkd-ihlal-tespiti-11-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/santiye-is-guvenligi-ve-kkd-ihlal-tespiti-11-sinif",
+    "tasks": "object-detection",
+    "image_count": 15149,
+    "annotation_count": 61783,
+    "class_count": 11,
+    "sample_classes": "gloves, goggles, helmet, mask, no-gloves, no-helmet, no-mask, no_vest, person, shoes",
+    "health": "90 (A)"
+  },
+  {
     "name": "Otonom Sürüş ve Trafik Sahnesi Nesne Tespiti (11 Sınıf)",
     "slug": "otonom-surus-ve-trafik-sahnesi-nesne-tespiti-11-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/otonom-surus-ve-trafik-sahnesi-nesne-tespiti-11-sinif",
@@ -547,6 +558,17 @@
     "annotation_count": 25115,
     "class_count": 8,
     "sample_classes": "Alligator Cracking, Longitudinal Crack, Pothole, Rutting, Transverse Crack, bleeding, raveling, stripping",
+    "health": "100 (A)"
+  },
+  {
+    "name": "Saha İş Eldiveni Kullanım ve İhlal Tespiti (3 Sınıf)",
+    "slug": "saha-is-eldiveni-kullanim-ve-ihlal-tespiti-3-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/saha-is-eldiveni-kullanim-ve-ihlal-tespiti-3-sinif",
+    "tasks": "object-detection",
+    "image_count": 10926,
+    "annotation_count": 22269,
+    "class_count": 3,
+    "sample_classes": "glove, glove_not_worn, no_glove",
     "health": "100 (A)"
   },
   {
@@ -834,17 +856,6 @@
     "class_count": 4,
     "sample_classes": "coin, nail, nut, screw",
     "health": "100 (A)"
-  },
-  {
-    "name": "Geniş Ölçekli Yaban Hayvanı Tespiti (16 Sınıf)",
-    "slug": "genis-olcekli-yaban-hayvani-tespiti-16-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/genis-olcekli-yaban-hayvani-tespiti-16-sinif",
-    "tasks": "object-detection",
-    "image_count": 8344,
-    "annotation_count": 16512,
-    "class_count": 16,
-    "sample_classes": "black bear, bobcat, chimp, coyote, deer, gorilla, grizzly, human, moose, mountain lion",
-    "health": "90 (A)"
   },
   {
     "name": "Kovan Önü Bal Arısı Tespiti ve Sayımı (1 Sınıf)",
@@ -1394,17 +1405,6 @@
     "annotation_count": 16023,
     "class_count": 9,
     "sample_classes": "Igneous_Basalt, Igneous_Diorite, Igneous_Granite, Metamorphic_Marble, Metamorphic_Quartize, Sedimentary_Chalk, Sedimentary_Limestone, Sedimentary_Sandstone, Sedimentary_coal",
-    "health": "100 (A)"
-  },
-  {
-    "name": "Yeni Zelanda Carabidae Böcek Cinsleri Tespiti (76 Sınıf)",
-    "slug": "yeni-zelanda-carabidae-bocek-cinsleri-tespiti-76-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/yeni-zelanda-carabidae-bocek-cinsleri-tespiti-76-sinif",
-    "tasks": "object-detection",
-    "image_count": 4715,
-    "annotation_count": 4715,
-    "class_count": 76,
-    "sample_classes": "Actenonyx, Agonocheila, Allocinopus, Amarophilus, Amarotypus, Amaroxenus, Anisodactylus, Anomotarus, Aulacopodus, Bembidion",
     "health": "100 (A)"
   },
   {
@@ -2365,17 +2365,6 @@
     "health": "100 (A)"
   },
   {
-    "name": "Gemi ve Deniz Aracı Tespiti (1 Sınıf)",
-    "slug": "gemi-ve-deniz-araci-tespiti-1-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/gemi-ve-deniz-araci-tespiti-1-sinif",
-    "tasks": "object-detection",
-    "image_count": 2174,
-    "annotation_count": 5629,
-    "class_count": 1,
-    "sample_classes": "ship",
-    "health": "100 (A)"
-  },
-  {
     "name": "Yüksek Gerilim İzolatör Yüzey Kirliliği ve Kırık Disk Tespiti (7 Sınıf)",
     "slug": "yuksek-gerilim-izolator-yuzey-kirliligi-ve-kirik-disk-tespiti-7-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/yuksek-gerilim-izolator-yuzey-kirliligi-ve-kirik-disk-tespiti-7-sinif",
@@ -2739,6 +2728,17 @@
     "health": "90 (A)"
   },
   {
+    "name": "Havalimanı Apron ve Yer Hizmetleri Araçları Tespiti (10 Sınıf)",
+    "slug": "havalimani-apron-ve-yer-hizmetleri-araclari-tespiti-10-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/havalimani-apron-ve-yer-hizmetleri-araclari-tespiti-10-sinif",
+    "tasks": "object-detection",
+    "image_count": 1402,
+    "annotation_count": 18762,
+    "class_count": 10,
+    "sample_classes": "aircraft, baggage, bus, conveyor, fire truck, followme, oiltruck, stair, tractor, truck",
+    "health": "100 (A)"
+  },
+  {
     "name": "Depo ve Antrepo İçi Forklift ve Çalışan Güvenliği Tespiti (2 Sınıf)",
     "slug": "depo-ve-antrepo-ici-forklift-ve-calisan-guvenligi-tespiti-2-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/depo-ve-antrepo-ici-forklift-ve-calisan-guvenligi-tespiti-2-sinif",
@@ -2792,6 +2792,17 @@
     "class_count": 4,
     "sample_classes": "thick-dark-mark, thick-light-mark, thin-dark-mark, thin-light-mark",
     "health": "100 (A)"
+  },
+  {
+    "name": "Depo Forklift Araç Tespiti (1 Sınıf)",
+    "slug": "depo-forklift-arac-tespiti-1-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/depo-forklift-arac-tespiti-1-sinif",
+    "tasks": "object-detection",
+    "image_count": 1327,
+    "annotation_count": 1408,
+    "class_count": 1,
+    "sample_classes": "forklift",
+    "health": "90 (A)"
   },
   {
     "name": "Depo Forklift Araç Tespiti (1 Sınıf)",
@@ -3256,17 +3267,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "Mobil Vatandaş Bilimi Çok Sınıflı Atık Tespiti (22 Sınıf)",
-    "slug": "mobil-vatandas-bilimi-cok-sinifli-atik-tespiti-22-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/mobil-vatandas-bilimi-cok-sinifli-atik-tespiti-22-sinif",
-    "tasks": "object-detection",
-    "image_count": 850,
-    "annotation_count": 498,
-    "class_count": 22,
-    "sample_classes": "food_bottle_hdpe, food_bottle_pet, food_cup_pp-ps, food_jar_hdpe, food_jar_pet, food_lid_pp-ps, food_mesh_pe-pp, food_packet_pp, food_plate_ps, food_tray_pet",
-    "health": "100 (A)"
-  },
-  {
     "name": "Hava ve Uydu Görüntülerinden Petrol Kuyusu Tespiti (1 Sınıf)",
     "slug": "hava-ve-uydu-goruntulerinden-petrol-kuyusu-tespiti-1-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/hava-ve-uydu-goruntulerinden-petrol-kuyusu-tespiti-1-sinif",
@@ -3276,6 +3276,17 @@
     "class_count": 1,
     "sample_classes": "oil_well",
     "health": "90 (A)"
+  },
+  {
+    "name": "Mobil Vatandaş Bilimi Çok Sınıflı Atık Tespiti (22 Sınıf)",
+    "slug": "mobil-vatandas-bilimi-cok-sinifli-atik-tespiti-22-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/mobil-vatandas-bilimi-cok-sinifli-atik-tespiti-22-sinif",
+    "tasks": "object-detection",
+    "image_count": 850,
+    "annotation_count": 498,
+    "class_count": 22,
+    "sample_classes": "food_bottle_hdpe, food_bottle_pet, food_cup_pp-ps, food_jar_hdpe, food_jar_pet, food_lid_pp-ps, food_mesh_pe-pp, food_packet_pp, food_plate_ps, food_tray_pet",
+    "health": "100 (A)"
   },
   {
     "name": "Otopark Doluluk ve Boş Park Yeri Tespiti (2 Sınıf)",
@@ -3430,17 +3441,6 @@
     "class_count": 2,
     "sample_classes": "apple, damaged_apple",
     "health": "90 (A)"
-  },
-  {
-    "name": "Şantiye Mobil Vinç, Buldozer, Ekskavatör ve İş Makineleri Tespiti (5 Sınıf)",
-    "slug": "santiye-mobil-vinc-buldozer-ekskavator-ve-is-makineleri-tespiti-5-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/santiye-mobil-vinc-buldozer-ekskavator-ve-is-makineleri-tespiti-5-sinif",
-    "tasks": "object-detection",
-    "image_count": 690,
-    "annotation_count": 824,
-    "class_count": 5,
-    "sample_classes": "Bull_dozer, Dumb_truck, Excavator, Loader, Mobile_crane",
-    "health": "100 (A)"
   },
   {
     "name": "İç Mekan Sandalye, Koltuk ve Masa Mobilya Tespiti (3 Sınıf)",
@@ -4235,17 +4235,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "Çalışma Masası Klavye ve Fare Çevre Birimi Tespiti (2 Sınıf)",
-    "slug": "calisma-masasi-klavye-ve-fare-cevre-birimi-tespiti-2-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/calisma-masasi-klavye-ve-fare-cevre-birimi-tespiti-2-sinif",
-    "tasks": "object-detection",
-    "image_count": 100,
-    "annotation_count": 85,
-    "class_count": 2,
-    "sample_classes": "Mouse, keyboard",
-    "health": "100 (A)"
-  },
-  {
     "name": "Şehir İçi Araba, Bisiklet, Motosiklet ve Yaya Tespiti (4 Sınıf)",
     "slug": "sehir-ici-araba-bisiklet-motosiklet-ve-yaya-tespiti-4-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/sehir-ici-araba-bisiklet-motosiklet-ve-yaya-tespiti-4-sinif",
@@ -4254,6 +4243,17 @@
     "annotation_count": 405,
     "class_count": 4,
     "sample_classes": "araba, bisiklet, motosiklet, yaya",
+    "health": "100 (A)"
+  },
+  {
+    "name": "Çalışma Masası Klavye ve Fare Çevre Birimi Tespiti (2 Sınıf)",
+    "slug": "calisma-masasi-klavye-ve-fare-cevre-birimi-tespiti-2-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/calisma-masasi-klavye-ve-fare-cevre-birimi-tespiti-2-sinif",
+    "tasks": "object-detection",
+    "image_count": 100,
+    "annotation_count": 85,
+    "class_count": 2,
+    "sample_classes": "Mouse, keyboard",
     "health": "100 (A)"
   },
   {
