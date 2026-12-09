@@ -143,17 +143,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "PCB Baskı Devre Kartı Kusur Tespiti (6 Sınıf)",
-    "slug": "pcb-baski-devre-karti-kusur-tespiti-6-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/pcb-baski-devre-karti-kusur-tespiti-6-sinif",
-    "tasks": "object-detection",
-    "image_count": 24896,
-    "annotation_count": 53707,
-    "class_count": 6,
-    "sample_classes": "missing_hole, mouse_bite, open_circuit, short, spur, spurious_copper",
-    "health": "90 (A)"
-  },
-  {
     "name": "İskambil Kartları Nesne Tespiti — Genişletilmiş (52 Sınıf)",
     "slug": "iskambil-kartlari-nesne-tespiti-genisletilmis-52-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/iskambil-kartlari-nesne-tespiti-genisletilmis-52-sinif",
@@ -649,6 +638,17 @@
     "health": "90 (A)"
   },
   {
+    "name": "Şişe ve Ambalaj Nesne Tespiti (1 Sınıf)",
+    "slug": "sise-ve-ambalaj-nesne-tespiti-1-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/sise-ve-ambalaj-nesne-tespiti-1-sinif",
+    "tasks": "object-detection",
+    "image_count": 9949,
+    "annotation_count": 19791,
+    "class_count": 1,
+    "sample_classes": "bottle",
+    "health": "90 (A)"
+  },
+  {
     "name": "Geniş Ölçekli Yangın Alevi, Duman ve Yangın Dışı Sahne Tespiti (3 Sınıf)",
     "slug": "genis-olcekli-yangin-alevi-duman-ve-yangin-disi-sahne-tespiti-3-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/genis-olcekli-yangin-alevi-duman-ve-yangin-disi-sahne-tespiti-3-sinif",
@@ -713,17 +713,6 @@
     "class_count": 5,
     "sample_classes": "bus, construction, cyclist, pedestrian, vehicle",
     "health": "100 (A)"
-  },
-  {
-    "name": "Kan Hücreleri Mikroskop Nesne Tespiti (8 Sınıf)",
-    "slug": "kan-hucreleri-mikroskop-nesne-tespiti-8-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/kan-hucreleri-mikroskop-nesne-tespiti-8-sinif",
-    "tasks": "image-segmentation",
-    "image_count": 9897,
-    "annotation_count": 10606,
-    "class_count": 8,
-    "sample_classes": "Basophil, Eosinophil, Erythroblast, IG, Lymphocyte, Monocyte, Neutrophil, Platelets",
-    "health": "90 (A)"
   },
   {
     "name": "Rüzgar Türbini Kanat Hasarı ve Yüzey Kusuru Tespiti (9 Sınıf)",
@@ -836,17 +825,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "İHA Hava Kamerasından Kentsel Trafik ve Yaya Tespiti (10 Sınıf)",
-    "slug": "iha-hava-kamerasindan-kentsel-trafik-ve-yaya-tespiti-10-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/iha-hava-kamerasindan-kentsel-trafik-ve-yaya-tespiti-10-sinif",
-    "tasks": "object-detection",
-    "image_count": 8626,
-    "annotation_count": 456987,
-    "class_count": 10,
-    "sample_classes": "awning-tricycle, bicycle, bus, car, motor, pedestrian, people, tricycle, truck, van",
-    "health": "100 (A)"
-  },
-  {
     "name": "Hava Görüntüsünden Çoklu Kara Aracı Tespiti (4 Sınıf)",
     "slug": "hava-goruntusunden-coklu-kara-araci-tespiti-4-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/hava-goruntusunden-coklu-kara-araci-tespiti-4-sinif",
@@ -855,6 +833,17 @@
     "annotation_count": 245079,
     "class_count": 4,
     "sample_classes": "bus, car, truck, van",
+    "health": "100 (A)"
+  },
+  {
+    "name": "İHA Hava Kamerasından Kentsel Trafik ve Yaya Tespiti (10 Sınıf)",
+    "slug": "iha-hava-kamerasindan-kentsel-trafik-ve-yaya-tespiti-10-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/iha-hava-kamerasindan-kentsel-trafik-ve-yaya-tespiti-10-sinif",
+    "tasks": "object-detection",
+    "image_count": 8626,
+    "annotation_count": 456987,
+    "class_count": 10,
+    "sample_classes": "awning-tricycle, bicycle, bus, car, motor, pedestrian, people, tricycle, truck, van",
     "health": "100 (A)"
   },
   {
@@ -913,17 +902,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "Su Altı Boru Hattı Tespiti (1 Sınıf)",
-    "slug": "su-alti-boru-hatti-tespiti-1-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/su-alti-boru-hatti-tespiti-1-sinif",
-    "tasks": "object-detection",
-    "image_count": 7971,
-    "annotation_count": 12238,
-    "class_count": 1,
-    "sample_classes": "pipe",
-    "health": "90 (A)"
-  },
-  {
     "name": "Baskılı Devre Kartı (PCB) Üretim Hatası Tespiti (6 Sınıf)",
     "slug": "baskili-devre-karti-pcb-uretim-hatasi-tespiti-6-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/baskili-devre-karti-pcb-uretim-hatasi-tespiti-6-sinif",
@@ -932,6 +910,17 @@
     "annotation_count": 16212,
     "class_count": 6,
     "sample_classes": "missing_hole, mouse_bite, open_circuit, short, spur, spurious_copper",
+    "health": "90 (A)"
+  },
+  {
+    "name": "Su Altı Boru Hattı Tespiti (1 Sınıf)",
+    "slug": "su-alti-boru-hatti-tespiti-1-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/su-alti-boru-hatti-tespiti-1-sinif",
+    "tasks": "object-detection",
+    "image_count": 7971,
+    "annotation_count": 12238,
+    "class_count": 1,
+    "sample_classes": "pipe",
     "health": "90 (A)"
   },
   {
@@ -1155,17 +1144,6 @@
     "health": "100 (A)"
   },
   {
-    "name": "Tarımsal Böcek ve Zararlı Tespiti (33 Sınıf)",
-    "slug": "tarimsal-bocek-ve-zararli-tespiti-33-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/tarimsal-bocek-ve-zararli-tespiti-33-sinif",
-    "tasks": "object-detection",
-    "image_count": 6185,
-    "annotation_count": 7065,
-    "class_count": 33,
-    "sample_classes": "Acalolepta, Aromia, Batocera rubus, Batocera rufomaculata, Blaberus discoidalis, Brown marmorated stink bug, Caterpillar, Cepora nerissa, Cerura Vinula, Clostera",
-    "health": "90 (A)"
-  },
-  {
     "name": "Elektronik Cihaz ve Bileşen Tespiti (7 Sınıf)",
     "slug": "elektronik-cihaz-ve-bilesen-tespiti-7-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/elektronik-cihaz-ve-bilesen-tespiti-7-sinif",
@@ -1174,6 +1152,17 @@
     "annotation_count": 7061,
     "class_count": 7,
     "sample_classes": "Capacitor, Diode, Diode Zener, LED, Resistor, Switch, Transistor",
+    "health": "90 (A)"
+  },
+  {
+    "name": "Tarımsal Böcek ve Zararlı Tespiti (33 Sınıf)",
+    "slug": "tarimsal-bocek-ve-zararli-tespiti-33-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/tarimsal-bocek-ve-zararli-tespiti-33-sinif",
+    "tasks": "object-detection",
+    "image_count": 6185,
+    "annotation_count": 7065,
+    "class_count": 33,
+    "sample_classes": "Acalolepta, Aromia, Batocera rubus, Batocera rufomaculata, Blaberus discoidalis, Brown marmorated stink bug, Caterpillar, Cepora nerissa, Cerura Vinula, Clostera",
     "health": "90 (A)"
   },
   {
@@ -1243,9 +1232,9 @@
     "health": "100 (A)"
   },
   {
-    "name": "Denizcilik ve Liman Güvenliği Gemi Türleri Tespiti (6 Sınıf)",
-    "slug": "denizcilik-ve-liman-guvenligi-gemi-turleri-tespiti-6-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/denizcilik-ve-liman-guvenligi-gemi-turleri-tespiti-6-sinif",
+    "name": "Denizcilik ve Donanma Gemileri Çok Sınıflı Tespiti (6 Sınıf)",
+    "slug": "denizcilik-ve-donanma-gemileri-cok-sinifli-tespiti-6-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/denizcilik-ve-donanma-gemileri-cok-sinifli-tespiti-6-sinif",
     "tasks": "object-detection",
     "image_count": 5401,
     "annotation_count": 7389,
@@ -1254,9 +1243,9 @@
     "health": "100 (A)"
   },
   {
-    "name": "Denizcilik ve Donanma Gemileri Çok Sınıflı Tespiti (6 Sınıf)",
-    "slug": "denizcilik-ve-donanma-gemileri-cok-sinifli-tespiti-6-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/denizcilik-ve-donanma-gemileri-cok-sinifli-tespiti-6-sinif",
+    "name": "Denizcilik ve Liman Güvenliği Gemi Türleri Tespiti (6 Sınıf)",
+    "slug": "denizcilik-ve-liman-guvenligi-gemi-turleri-tespiti-6-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/denizcilik-ve-liman-guvenligi-gemi-turleri-tespiti-6-sinif",
     "tasks": "object-detection",
     "image_count": 5401,
     "annotation_count": 7389,
@@ -2002,17 +1991,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "Yangın, Alev ve Patlama Olayı Tespiti (3 Sınıf)",
-    "slug": "yangin-alev-ve-patlama-olayi-tespiti-3-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/yangin-alev-ve-patlama-olayi-tespiti-3-sinif",
-    "tasks": "object-detection",
-    "image_count": 2791,
-    "annotation_count": 4639,
-    "class_count": 3,
-    "sample_classes": "Solid, explosion, fire",
-    "health": "90 (A)"
-  },
-  {
     "name": "Kedi Nesne Tespiti (1 Sınıf)",
     "slug": "kedi-nesne-tespiti-1-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/kedi-nesne-tespiti-1-sinif",
@@ -2563,9 +2541,9 @@
     "health": "90 (A)"
   },
   {
-    "name": "FLIR Termal ve RGB Çok Modlu Trafik Nesnesi Tespiti (4 Sınıf)",
-    "slug": "flir-termal-ve-rgb-cok-modlu-trafik-nesnesi-tespiti-4-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/flir-termal-ve-rgb-cok-modlu-trafik-nesnesi-tespiti-4-sinif",
+    "name": "Termal ve RGB Görüntülerde Yaya, Araç, Bisiklet ve Köpek Tespiti (4 Sınıf)",
+    "slug": "termal-ve-rgb-goruntulerde-yaya-arac-bisiklet-ve-kopek-tespiti-4-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/termal-ve-rgb-goruntulerde-yaya-arac-bisiklet-ve-kopek-tespiti-4-sinif",
     "tasks": "object-detection",
     "image_count": 1771,
     "annotation_count": 14591,
@@ -2574,9 +2552,9 @@
     "health": "100 (A)"
   },
   {
-    "name": "Termal ve RGB Görüntülerde Yaya, Araç, Bisiklet ve Köpek Tespiti (4 Sınıf)",
-    "slug": "termal-ve-rgb-goruntulerde-yaya-arac-bisiklet-ve-kopek-tespiti-4-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/termal-ve-rgb-goruntulerde-yaya-arac-bisiklet-ve-kopek-tespiti-4-sinif",
+    "name": "FLIR Termal ve RGB Çok Modlu Trafik Nesnesi Tespiti (4 Sınıf)",
+    "slug": "flir-termal-ve-rgb-cok-modlu-trafik-nesnesi-tespiti-4-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/flir-termal-ve-rgb-cok-modlu-trafik-nesnesi-tespiti-4-sinif",
     "tasks": "object-detection",
     "image_count": 1771,
     "annotation_count": 14591,
@@ -2893,6 +2871,17 @@
     "health": "90 (A)"
   },
   {
+    "name": "Endüstriyel Yüzey Korozyon, Çatlak ve Kayma Tespiti (3 Sınıf)",
+    "slug": "endustriyel-yuzey-korozyon-catlak-ve-kayma-tespiti-3-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/endustriyel-yuzey-korozyon-catlak-ve-kayma-tespiti-3-sinif",
+    "tasks": "object-detection",
+    "image_count": 1249,
+    "annotation_count": 4816,
+    "class_count": 3,
+    "sample_classes": "Slippage, corrosion, crack",
+    "health": "90 (A)"
+  },
+  {
     "name": "Çok Türlü Doğa ve Hayvan Tespiti (19 Sınıf)",
     "slug": "cok-turlu-doga-ve-hayvan-tespiti-19-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/cok-turlu-doga-ve-hayvan-tespiti-19-sinif",
@@ -3102,17 +3091,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "Nakliye Kamyonu ve Tarım Ürünü Yük Tespiti (2 Sınıf)",
-    "slug": "nakliye-kamyonu-ve-tarim-urunu-yuk-tespiti-2-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/nakliye-kamyonu-ve-tarim-urunu-yuk-tespiti-2-sinif",
-    "tasks": "object-detection",
-    "image_count": 1000,
-    "annotation_count": 1435,
-    "class_count": 2,
-    "sample_classes": "truck, vegetable",
-    "health": "90 (A)"
-  },
-  {
     "name": "Sentetik Trafik Araba, Motosiklet ve Yaya Tespiti (3 Sınıf)",
     "slug": "sentetik-trafik-araba-motosiklet-ve-yaya-tespiti-3-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/sentetik-trafik-araba-motosiklet-ve-yaya-tespiti-3-sinif",
@@ -3121,6 +3099,28 @@
     "annotation_count": 2851,
     "class_count": 3,
     "sample_classes": "araba, motosiklet, yaya",
+    "health": "90 (A)"
+  },
+  {
+    "name": "İçecek Şişesi Tespiti (1 Sınıf)",
+    "slug": "icecek-sisesi-tespiti-1-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/icecek-sisesi-tespiti-1-sinif",
+    "tasks": "object-detection",
+    "image_count": 1000,
+    "annotation_count": 3787,
+    "class_count": 1,
+    "sample_classes": "bottle",
+    "health": "100 (A)"
+  },
+  {
+    "name": "Nakliye Kamyonu ve Tarım Ürünü Yük Tespiti (2 Sınıf)",
+    "slug": "nakliye-kamyonu-ve-tarim-urunu-yuk-tespiti-2-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/nakliye-kamyonu-ve-tarim-urunu-yuk-tespiti-2-sinif",
+    "tasks": "object-detection",
+    "image_count": 1000,
+    "annotation_count": 1435,
+    "class_count": 2,
+    "sample_classes": "truck, vegetable",
     "health": "90 (A)"
   },
   {
@@ -3223,17 +3223,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "Trafik İşaretleri ve Yol Levhaları Nesne Tespiti (4 Sınıf)",
-    "slug": "trafik-isaretleri-ve-yol-levhalari-nesne-tespiti-4-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/trafik-isaretleri-ve-yol-levhalari-nesne-tespiti-4-sinif",
-    "tasks": "object-detection",
-    "image_count": 875,
-    "annotation_count": 1241,
-    "class_count": 4,
-    "sample_classes": "crosswalk, speedlimit, stop, trafficlight",
-    "health": "100 (A)"
-  },
-  {
     "name": "Yol Çalışması KKD Ekipmanları ve Trafik Konisi Tespiti (8 Sınıf)",
     "slug": "yol-calismasi-kkd-ekipmanlari-ve-trafik-konisi-tespiti-8-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/yol-calismasi-kkd-ekipmanlari-ve-trafik-konisi-tespiti-8-sinif",
@@ -3267,17 +3256,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "Mobil Vatandaş Bilimi Çok Sınıflı Atık Tespiti (22 Sınıf)",
-    "slug": "mobil-vatandas-bilimi-cok-sinifli-atik-tespiti-22-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/mobil-vatandas-bilimi-cok-sinifli-atik-tespiti-22-sinif",
-    "tasks": "object-detection",
-    "image_count": 850,
-    "annotation_count": 498,
-    "class_count": 22,
-    "sample_classes": "food_bottle_hdpe, food_bottle_pet, food_cup_pp-ps, food_jar_hdpe, food_jar_pet, food_lid_pp-ps, food_mesh_pe-pp, food_packet_pp, food_plate_ps, food_tray_pet",
-    "health": "100 (A)"
-  },
-  {
     "name": "Hava ve Uydu Görüntülerinden Petrol Kuyusu Tespiti (1 Sınıf)",
     "slug": "hava-ve-uydu-goruntulerinden-petrol-kuyusu-tespiti-1-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/hava-ve-uydu-goruntulerinden-petrol-kuyusu-tespiti-1-sinif",
@@ -3287,6 +3265,17 @@
     "class_count": 1,
     "sample_classes": "oil_well",
     "health": "90 (A)"
+  },
+  {
+    "name": "Mobil Vatandaş Bilimi Çok Sınıflı Atık Tespiti (22 Sınıf)",
+    "slug": "mobil-vatandas-bilimi-cok-sinifli-atik-tespiti-22-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/mobil-vatandas-bilimi-cok-sinifli-atik-tespiti-22-sinif",
+    "tasks": "object-detection",
+    "image_count": 850,
+    "annotation_count": 498,
+    "class_count": 22,
+    "sample_classes": "food_bottle_hdpe, food_bottle_pet, food_cup_pp-ps, food_jar_hdpe, food_jar_pet, food_lid_pp-ps, food_mesh_pe-pp, food_packet_pp, food_plate_ps, food_tray_pet",
+    "health": "100 (A)"
   },
   {
     "name": "Otopark Doluluk ve Boş Park Yeri Tespiti (2 Sınıf)",
@@ -3410,14 +3399,14 @@
     "health": "90 (A)"
   },
   {
-    "name": "İnşaat Sahası Baret, Maske, Yelek ve Araç Güvenliği Tespiti (8 Sınıf)",
-    "slug": "insaat-sahasi-baret-maske-yelek-ve-arac-guvenligi-tespiti-8-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/insaat-sahasi-baret-maske-yelek-ve-arac-guvenligi-tespiti-8-sinif",
+    "name": "Trafik Görüntülerinde Araç Plakası Tespiti (1 Sınıf)",
+    "slug": "trafik-goruntulerinde-arac-plakasi-tespiti-1-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/trafik-goruntulerinde-arac-plakasi-tespiti-1-sinif",
     "tasks": "object-detection",
-    "image_count": 717,
-    "annotation_count": 3944,
-    "class_count": 8,
-    "sample_classes": "Hardhat, Mask, NO-Hardhat, NO-Mask, NO-Safety Vest, Person, Safety Vest, vehicle",
+    "image_count": 720,
+    "annotation_count": 831,
+    "class_count": 1,
+    "sample_classes": "license plate",
     "health": "100 (A)"
   },
   {
@@ -3430,6 +3419,17 @@
     "class_count": 28,
     "sample_classes": "Agrotis, Athetis lepigone, Athetis lineosa, Chilo suppressalis, Cnaphalocrocis medinalis Guenee, Creatonotus transiens, Diaphania indica, Endotricha consocia, Euproctis sparsa, Gryllidae",
     "health": "90 (A)"
+  },
+  {
+    "name": "İnşaat Sahası Baret, Maske, Yelek ve Araç Güvenliği Tespiti (8 Sınıf)",
+    "slug": "insaat-sahasi-baret-maske-yelek-ve-arac-guvenligi-tespiti-8-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/insaat-sahasi-baret-maske-yelek-ve-arac-guvenligi-tespiti-8-sinif",
+    "tasks": "object-detection",
+    "image_count": 717,
+    "annotation_count": 3944,
+    "class_count": 8,
+    "sample_classes": "Hardhat, Mask, NO-Hardhat, NO-Mask, NO-Safety Vest, Person, Safety Vest, vehicle",
+    "health": "100 (A)"
   },
   {
     "name": "Sağlam ve Hasarlı Elma Kalite Ayrıştırma Tespiti (2 Sınıf)",
@@ -3894,17 +3894,6 @@
     "health": "100 (A)"
   },
   {
-    "name": "Kan Yayması Mikroskopisinde Sıtma Paraziti ve Lökosit Tespiti (6 Sınıf)",
-    "slug": "kan-yaymasi-mikroskopisinde-sitma-paraziti-ve-lokosit-tespiti-6-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/kan-yaymasi-mikroskopisinde-sitma-paraziti-ve-lokosit-tespiti-6-sinif",
-    "tasks": "object-detection",
-    "image_count": 314,
-    "annotation_count": 5375,
-    "class_count": 6,
-    "sample_classes": "PF_ T, PF_T, PV_A, PV_S, PV_T, WBC",
-    "health": "100 (A)"
-  },
-  {
     "name": "Animasyon Avatar Karakter Tespiti (1 Sınıf)",
     "slug": "animasyon-avatar-karakter-tespiti-1-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/animasyon-avatar-karakter-tespiti-1-sinif",
@@ -3914,6 +3903,17 @@
     "class_count": 1,
     "sample_classes": "Character",
     "health": "90 (A)"
+  },
+  {
+    "name": "Kan Yayması Mikroskopisinde Sıtma Paraziti ve Lökosit Tespiti (6 Sınıf)",
+    "slug": "kan-yaymasi-mikroskopisinde-sitma-paraziti-ve-lokosit-tespiti-6-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/kan-yaymasi-mikroskopisinde-sitma-paraziti-ve-lokosit-tespiti-6-sinif",
+    "tasks": "object-detection",
+    "image_count": 314,
+    "annotation_count": 5375,
+    "class_count": 6,
+    "sample_classes": "PF_ T, PF_T, PV_A, PV_S, PV_T, WBC",
+    "health": "100 (A)"
   },
   {
     "name": "Histopatoloji Hücre Mitoz Bölünme Tespiti (1 Sınıf)",
@@ -3927,17 +3927,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "Masaüstü Bilgisayar Monitör, Klavye ve Fare Tespiti (3 Sınıf)",
-    "slug": "masaustu-bilgisayar-monitor-klavye-ve-fare-tespiti-3-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/masaustu-bilgisayar-monitor-klavye-ve-fare-tespiti-3-sinif",
-    "tasks": "object-detection",
-    "image_count": 300,
-    "annotation_count": 426,
-    "class_count": 3,
-    "sample_classes": "keyboard, monitor, mouse",
-    "health": "100 (A)"
-  },
-  {
     "name": "Perakende Satış Fişi Tarih, Firma ve Tutar Alanı Tespiti (6 Sınıf)",
     "slug": "perakende-satis-fisi-tarih-firma-ve-tutar-alani-tespiti-6-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/perakende-satis-fisi-tarih-firma-ve-tutar-alani-tespiti-6-sinif",
@@ -3946,6 +3935,17 @@
     "annotation_count": 1779,
     "class_count": 6,
     "sample_classes": "Date, Time, address, company, invoiceNo, total",
+    "health": "100 (A)"
+  },
+  {
+    "name": "Masaüstü Bilgisayar Monitör, Klavye ve Fare Tespiti (3 Sınıf)",
+    "slug": "masaustu-bilgisayar-monitor-klavye-ve-fare-tespiti-3-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/masaustu-bilgisayar-monitor-klavye-ve-fare-tespiti-3-sinif",
+    "tasks": "object-detection",
+    "image_count": 300,
+    "annotation_count": 426,
+    "class_count": 3,
+    "sample_classes": "keyboard, monitor, mouse",
     "health": "100 (A)"
   },
   {
@@ -4189,6 +4189,17 @@
     "class_count": 2,
     "sample_classes": "mask, no-mask",
     "health": "90 (A)"
+  },
+  {
+    "name": "Endüstriyel Hat Kalite Kontrol Uygun ve Hatalı Parça Tespiti (2 Sınıf)",
+    "slug": "endustriyel-hat-kalite-kontrol-uygun-ve-hatali-parca-tespiti-2-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/endustriyel-hat-kalite-kontrol-uygun-ve-hatali-parca-tespiti-2-sinif",
+    "tasks": "object-detection",
+    "image_count": 145,
+    "annotation_count": 562,
+    "class_count": 2,
+    "sample_classes": "ng, ok",
+    "health": "100 (A)"
   },
   {
     "name": "Elektrik Devre Şeması Gerilim ve Akım Sembolleri Tespiti (6 Sınıf)",
