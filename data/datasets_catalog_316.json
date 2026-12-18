@@ -627,17 +627,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "Yangın ve Duman Nesne Tespiti (2 Sınıf)",
-    "slug": "yangin-ve-duman-nesne-tespiti-2-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/yangin-ve-duman-nesne-tespiti-2-sinif",
-    "tasks": "object-detection",
-    "image_count": 10056,
-    "annotation_count": 18776,
-    "class_count": 2,
-    "sample_classes": "api, asap",
-    "health": "90 (A)"
-  },
-  {
     "name": "Şişe ve Ambalaj Nesne Tespiti (1 Sınıf)",
     "slug": "sise-ve-ambalaj-nesne-tespiti-1-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/sise-ve-ambalaj-nesne-tespiti-1-sinif",
@@ -1254,6 +1243,17 @@
     "health": "100 (A)"
   },
   {
+    "name": "Denizcilik ve Donanma Gemileri Çok Sınıflı Tespiti (6 Sınıf)",
+    "slug": "denizcilik-ve-donanma-gemileri-cok-sinifli-tespiti-6-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/denizcilik-ve-donanma-gemileri-cok-sinifli-tespiti-6-sinif",
+    "tasks": "object-detection",
+    "image_count": 5401,
+    "annotation_count": 7389,
+    "class_count": 6,
+    "sample_classes": "Cargo_Ship, Destroyer, Fishing-boats, Frigate, battelship, corvette",
+    "health": "100 (A)"
+  },
+  {
     "name": "Kentsel Trafik Yaya ve Çoklu Araç Tespiti (5 Sınıf)",
     "slug": "kentsel-trafik-yaya-ve-coklu-arac-tespiti-5-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/kentsel-trafik-yaya-ve-coklu-arac-tespiti-5-sinif",
@@ -1658,28 +1658,6 @@
     "annotation_count": 7774,
     "class_count": 5,
     "sample_classes": "Gun, Knife, Pliers, Scissors, Wrench",
-    "health": "90 (A)"
-  },
-  {
-    "name": "Hava Görüntülerinden Büyükbaş ve Küçükbaş Hayvan Sürüsü Tespiti (5 Sınıf)",
-    "slug": "hava-goruntulerinden-buyukbas-ve-kucukbas-hayvan-surusu-tespiti-5-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/hava-goruntulerinden-buyukbas-ve-kucukbas-hayvan-surusu-tespiti-5-sinif",
-    "tasks": "object-detection",
-    "image_count": 3737,
-    "annotation_count": 167635,
-    "class_count": 5,
-    "sample_classes": "cattle, Lying-Cow, Standing-Cow, cow, sheep",
-    "health": "90 (A)"
-  },
-  {
-    "name": "Hava Görüntülerinden Büyükbaş ve Küçükbaş Hayvan Sürüsü Tespiti (5 Sınıf)",
-    "slug": "hava-goruntulerinden-buyukbas-ve-kucukbas-hayvan-surusu-tespiti-5-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/hava-goruntulerinden-buyukbas-ve-kucukbas-hayvan-surusu-tespiti-5-sinif",
-    "tasks": "object-detection",
-    "image_count": 3737,
-    "annotation_count": 167635,
-    "class_count": 5,
-    "sample_classes": "cattle, Lying-Cow, Standing-Cow, cow, sheep",
     "health": "90 (A)"
   },
   {
@@ -2431,6 +2409,17 @@
     "health": "90 (A)"
   },
   {
+    "name": "Karayolu Trafik Levhası ve Işığı Tespiti (21 Sınıf)",
+    "slug": "karayolu-trafik-levhasi-ve-isigi-tespiti-21-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/karayolu-trafik-levhasi-ve-isigi-tespiti-21-sinif",
+    "tasks": "object-detection",
+    "image_count": 2093,
+    "annotation_count": 2266,
+    "class_count": 21,
+    "sample_classes": "bus_stop, do_not_enter, do_not_stop, do_not_turn_l, do_not_turn_r, do_not_u_turn, enter_left_lane, green_light, left_right_lane, no_parking",
+    "health": "100 (A)"
+  },
+  {
     "name": "Domates Olgunluk Aşamaları ve Yüzey Kusurları Tespiti (7 Sınıf)",
     "slug": "domates-olgunluk-asamalari-ve-yuzey-kusurlari-tespiti-7-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/domates-olgunluk-asamalari-ve-yuzey-kusurlari-tespiti-7-sinif",
@@ -3078,6 +3067,17 @@
     "class_count": 1,
     "sample_classes": "motorcycle",
     "health": "90 (A)"
+  },
+  {
+    "name": "Şantiye Personeli KKD Kullanım ve İhlal Tespiti (12 Sınıf)",
+    "slug": "santiye-personeli-kkd-kullanim-ve-ihlal-tespiti-12-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/santiye-personeli-kkd-kullanim-ve-ihlal-tespiti-12-sinif",
+    "tasks": "object-detection",
+    "image_count": 1000,
+    "annotation_count": 14863,
+    "class_count": 12,
+    "sample_classes": "Person, boots, forklift, gloves, goggles, helmet, no_boots, no_gloves, no_goggle, no_helmet",
+    "health": "100 (A)"
   },
   {
     "name": "Çiftlik ve Kırsal Alan Hayvanları Tespiti (10 Sınıf)",
@@ -3784,17 +3784,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "Hurma Ağacı Budama ve Kesim Noktası Tespiti (1 Sınıf)",
-    "slug": "hurma-agaci-budama-ve-kesim-noktasi-tespiti-1-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/hurma-agaci-budama-ve-kesim-noktasi-tespiti-1-sinif",
-    "tasks": "object-detection",
-    "image_count": 377,
-    "annotation_count": 755,
-    "class_count": 1,
-    "sample_classes": "DateBranch",
-    "health": "100 (A)"
-  },
-  {
     "name": "Karayolu Otobüs, Kamyon, Otomobil ve Motosiklet Tespiti (4 Sınıf)",
     "slug": "karayolu-otobus-kamyon-otomobil-ve-motosiklet-tespiti-4-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/karayolu-otobus-kamyon-otomobil-ve-motosiklet-tespiti-4-sinif",
@@ -4057,6 +4046,17 @@
     "class_count": 2,
     "sample_classes": "gauges, numbers",
     "health": "90 (A)"
+  },
+  {
+    "name": "Jeolojik Tortul Kayaç Katman Yapıları Tespiti (5 Sınıf)",
+    "slug": "jeolojik-tortul-kayac-katman-yapilari-tespiti-5-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/jeolojik-tortul-kayac-katman-yapilari-tespiti-5-sinif",
+    "tasks": "object-detection",
+    "image_count": 222,
+    "annotation_count": 4481,
+    "class_count": 5,
+    "sample_classes": "Cross bedding, Low angle, Massive, Parallel lamination, mud drape",
+    "health": "100 (A)"
   },
   {
     "name": "Şehir İçi Trafik ve Toplu Taşıma Araç Tespiti (1 Sınıf)",
