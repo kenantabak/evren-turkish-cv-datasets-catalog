@@ -616,17 +616,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "Yangın ve Duman Nesne Tespiti (2 Sınıf)",
-    "slug": "yangin-ve-duman-nesne-tespiti-2-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/yangin-ve-duman-nesne-tespiti-2-sinif",
-    "tasks": "object-detection",
-    "image_count": 10056,
-    "annotation_count": 18776,
-    "class_count": 2,
-    "sample_classes": "api, asap",
-    "health": "90 (A)"
-  },
-  {
     "name": "Şişe ve Ambalaj Nesne Tespiti (1 Sınıf)",
     "slug": "sise-ve-ambalaj-nesne-tespiti-1-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/sise-ve-ambalaj-nesne-tespiti-1-sinif",
@@ -1659,6 +1648,17 @@
     "class_count": 5,
     "sample_classes": "Gun, Knife, Pliers, Scissors, Wrench",
     "health": "90 (A)"
+  },
+  {
+    "name": "Hava Görüntülerinden Büyükbaş ve Küçükbaş Hayvan Sürüsü Tespiti (5 Sınıf)",
+    "slug": "hava-goruntulerinden-buyukbas-ve-kucukbas-hayvan-surusu-tespiti-5-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/hava-goruntulerinden-buyukbas-ve-kucukbas-hayvan-surusu-tespiti-5-sinif",
+    "tasks": "object-detection",
+    "image_count": 3737,
+    "annotation_count": 167635,
+    "class_count": 5,
+    "sample_classes": "cattle, Lying-Cow, Standing-Cow, cow, sheep",
+    "health": "100 (A)"
   },
   {
     "name": "Çok Sınıflı Cilt Lezyonu Tespiti (12 Sınıf)",
