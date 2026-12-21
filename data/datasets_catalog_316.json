@@ -110,17 +110,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "Hava Görüntülerinden Kule ve Direk Yapıları Tespiti (1 Sınıf)",
-    "slug": "hava-goruntulerinden-kule-ve-direk-yapilari-tespiti-1-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/hava-goruntulerinden-kule-ve-direk-yapilari-tespiti-1-sinif",
-    "tasks": "object-detection",
-    "image_count": 26088,
-    "annotation_count": 26939,
-    "class_count": 1,
-    "sample_classes": "tower",
-    "health": "90 (A)"
-  },
-  {
     "name": "Drone Görüntülerinden İnsan, Taşıt ve İniş Alanı Tespiti (4 Sınıf)",
     "slug": "drone-goruntulerinden-insan-tasit-ve-inis-alani-tespiti-4-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/drone-goruntulerinden-insan-tasit-ve-inis-alani-tespiti-4-sinif",
@@ -185,17 +174,6 @@
     "class_count": 12,
     "sample_classes": "0, 1, 2, 3, 4, 5, 6, 7, 8, 9",
     "health": "90 (A)"
-  },
-  {
-    "name": "Hava Görüntülerinden Endüstriyel Saha, Bina ve Ağır Vasıta Tespiti (60 Sınıf)",
-    "slug": "hava-goruntulerinden-endustriyel-saha-bina-ve-agir-vasita-tespiti-60-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/hava-goruntulerinden-endustriyel-saha-bina-ve-agir-vasita-tespiti-60-sinif",
-    "tasks": "object-detection",
-    "image_count": 22372,
-    "annotation_count": 1093119,
-    "class_count": 60,
-    "sample_classes": "Aircraft Hangar, Barge, Building, Bus, Cargo Truck, Cargo-Container Car, Cement Mixer, Construction Site, Container Crane, Container Ship",
-    "health": "100 (A)"
   },
   {
     "name": "Denizcilik Gözetimi İçin Balıkçı Teknesi, Ticari Gemi ve Savaş Gemisi Tespiti (5 Sınıf)",
@@ -616,6 +594,17 @@
     "health": "90 (A)"
   },
   {
+    "name": "Yangın ve Duman Nesne Tespiti (2 Sınıf)",
+    "slug": "yangin-ve-duman-nesne-tespiti-2-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/yangin-ve-duman-nesne-tespiti-2-sinif",
+    "tasks": "object-detection",
+    "image_count": 10056,
+    "annotation_count": 18776,
+    "class_count": 2,
+    "sample_classes": "api, asap",
+    "health": "100 (A)"
+  },
+  {
     "name": "Şişe ve Ambalaj Nesne Tespiti (1 Sınıf)",
     "slug": "sise-ve-ambalaj-nesne-tespiti-1-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/sise-ve-ambalaj-nesne-tespiti-1-sinif",
@@ -803,17 +792,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "İHA Hava Kamerasından Kentsel Trafik ve Yaya Tespiti (10 Sınıf)",
-    "slug": "iha-hava-kamerasindan-kentsel-trafik-ve-yaya-tespiti-10-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/iha-hava-kamerasindan-kentsel-trafik-ve-yaya-tespiti-10-sinif",
-    "tasks": "object-detection",
-    "image_count": 8626,
-    "annotation_count": 456987,
-    "class_count": 10,
-    "sample_classes": "awning-tricycle, bicycle, bus, car, motor, pedestrian, people, tricycle, truck, van",
-    "health": "100 (A)"
-  },
-  {
     "name": "Hava Görüntüsünden Çoklu Kara Aracı Tespiti (4 Sınıf)",
     "slug": "hava-goruntusunden-coklu-kara-araci-tespiti-4-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/hava-goruntusunden-coklu-kara-araci-tespiti-4-sinif",
@@ -822,6 +800,17 @@
     "annotation_count": 245079,
     "class_count": 4,
     "sample_classes": "bus, car, truck, van",
+    "health": "100 (A)"
+  },
+  {
+    "name": "İHA Hava Kamerasından Kentsel Trafik ve Yaya Tespiti (10 Sınıf)",
+    "slug": "iha-hava-kamerasindan-kentsel-trafik-ve-yaya-tespiti-10-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/iha-hava-kamerasindan-kentsel-trafik-ve-yaya-tespiti-10-sinif",
+    "tasks": "object-detection",
+    "image_count": 8626,
+    "annotation_count": 456987,
+    "class_count": 10,
+    "sample_classes": "awning-tricycle, bicycle, bus, car, motor, pedestrian, people, tricycle, truck, van",
     "health": "100 (A)"
   },
   {
@@ -3025,6 +3014,17 @@
     "health": "90 (A)"
   },
   {
+    "name": "Elektrik Devre Şeması Bileşenleri Tespiti (7 Sınıf)",
+    "slug": "elektrik-devre-semasi-bilesenleri-tespiti-7-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/elektrik-devre-semasi-bilesenleri-tespiti-7-sinif",
+    "tasks": "object-detection",
+    "image_count": 1049,
+    "annotation_count": 5854,
+    "class_count": 7,
+    "sample_classes": "voltage_source, voltage_arrow, capacitor, current_source, inductor, resistor, dc_battery",
+    "health": "100 (A)"
+  },
+  {
     "name": "Karayolu Trafik, Araç, Yaya ve Hayvan Tespiti (9 Sınıf)",
     "slug": "karayolu-trafik-arac-yaya-ve-hayvan-tespiti-9-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/karayolu-trafik-arac-yaya-ve-hayvan-tespiti-9-sinif",
@@ -3256,6 +3256,17 @@
     "health": "90 (A)"
   },
   {
+    "name": "Mobil Vatandaş Bilimi Çok Sınıflı Atık Tespiti (22 Sınıf)",
+    "slug": "mobil-vatandas-bilimi-cok-sinifli-atik-tespiti-22-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/mobil-vatandas-bilimi-cok-sinifli-atik-tespiti-22-sinif",
+    "tasks": "object-detection",
+    "image_count": 850,
+    "annotation_count": 498,
+    "class_count": 22,
+    "sample_classes": "food_bottle_hdpe, food_bottle_pet, food_cup_pp-ps, food_jar_hdpe, food_jar_pet, food_lid_pp-ps, food_mesh_pe-pp, food_packet_pp, food_plate_ps, food_tray_pet",
+    "health": "100 (A)"
+  },
+  {
     "name": "Hava ve Uydu Görüntülerinden Petrol Kuyusu Tespiti (1 Sınıf)",
     "slug": "hava-ve-uydu-goruntulerinden-petrol-kuyusu-tespiti-1-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/hava-ve-uydu-goruntulerinden-petrol-kuyusu-tespiti-1-sinif",
@@ -3407,17 +3418,6 @@
     "annotation_count": 720,
     "class_count": 26,
     "sample_classes": "A, B, C, D, E, F, G, H, I, J",
-    "health": "90 (A)"
-  },
-  {
-    "name": "Tarımsal Zararlı Güve ve Böcek Türleri Tespiti (28 Sınıf)",
-    "slug": "tarimsal-zararli-guve-ve-bocek-turleri-tespiti-28-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/tarimsal-zararli-guve-ve-bocek-turleri-tespiti-28-sinif",
-    "tasks": "object-detection",
-    "image_count": 717,
-    "annotation_count": 1978,
-    "class_count": 28,
-    "sample_classes": "Agrotis, Athetis lepigone, Athetis lineosa, Chilo suppressalis, Cnaphalocrocis medinalis Guenee, Creatonotus transiens, Diaphania indica, Endotricha consocia, Euproctis sparsa, Gryllidae",
     "health": "90 (A)"
   },
   {
