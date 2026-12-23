@@ -198,6 +198,17 @@
     "health": "100 (A)"
   },
   {
+    "name": "Denizcilik Gözetimi İçin Balıkçı Teknesi, Ticari Gemi ve Savaş Gemisi Tespiti (5 Sınıf)",
+    "slug": "denizcilik-gozetimi-icin-balikci-teknesi-ticari-gemi-ve-savas-gemisi-tespiti-5-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/denizcilik-gozetimi-icin-balikci-teknesi-ticari-gemi-ve-savas-gemisi-tespiti-5-sinif",
+    "tasks": "object-detection",
+    "image_count": 19331,
+    "annotation_count": 25404,
+    "class_count": 5,
+    "sample_classes": "etc, fishing boat, merchant ship, people, warship",
+    "health": "100 (A)"
+  },
+  {
     "name": "Kamyon ve Ağır Vasıta Tespiti (1 Sınıf)",
     "slug": "kamyon-ve-agir-vasita-tespiti-1-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/kamyon-ve-agir-vasita-tespiti-1-sinif",
@@ -2692,17 +2703,6 @@
     "annotation_count": 32265,
     "class_count": 2,
     "sample_classes": "activated, non-activated",
-    "health": "90 (A)"
-  },
-  {
-    "name": "Kapsamlı KKD ve İhlal Tespiti (11 Sınıf)",
-    "slug": "kapsamli-kkd-ve-ihlal-tespiti-11-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/kapsamli-kkd-ve-ihlal-tespiti-11-sinif",
-    "tasks": "object-detection",
-    "image_count": 1416,
-    "annotation_count": 11521,
-    "class_count": 11,
-    "sample_classes": "Person, boots, gloves, goggles, helmet, no_boots, no_gloves, no_goggle, no_helmet, none",
     "health": "90 (A)"
   },
   {
