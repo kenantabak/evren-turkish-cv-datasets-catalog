@@ -286,6 +286,28 @@
     "health": "90 (A)"
   },
   {
+    "name": "Taş Kağıt Makas El Hareketi Tespiti (3 Sınıf)",
+    "slug": "tas-kagit-makas-el-hareketi-tespiti-3-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/tas-kagit-makas-el-hareketi-tespiti-3-sinif",
+    "tasks": "object-detection",
+    "image_count": 15874,
+    "annotation_count": 11179,
+    "class_count": 3,
+    "sample_classes": "Paper, Rock, Scissors",
+    "health": "100 (A)"
+  },
+  {
+    "name": "Taş Kağıt Makas El Hareketi Tespiti (3 Sınıf)",
+    "slug": "tas-kagit-makas-el-hareketi-tespiti-3-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/tas-kagit-makas-el-hareketi-tespiti-3-sinif",
+    "tasks": "object-detection",
+    "image_count": 15874,
+    "annotation_count": 11179,
+    "class_count": 3,
+    "sample_classes": "Paper, Rock, Scissors",
+    "health": "100 (A)"
+  },
+  {
     "name": "İnsansız Hava Aracı (İHA / Drone) ve Yaya Güvenlik Tespiti (2 Sınıf)",
     "slug": "insansiz-hava-araci-iha-drone-ve-yaya-guvenlik-tespiti-2-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/insansiz-hava-araci-iha-drone-ve-yaya-guvenlik-tespiti-2-sinif",
@@ -671,17 +693,6 @@
     "health": "100 (A)"
   },
   {
-    "name": "Kan Hücreleri Mikroskop Nesne Tespiti (8 Sınıf)",
-    "slug": "kan-hucreleri-mikroskop-nesne-tespiti-8-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/kan-hucreleri-mikroskop-nesne-tespiti-8-sinif",
-    "tasks": "image-segmentation",
-    "image_count": 9897,
-    "annotation_count": 10606,
-    "class_count": 8,
-    "sample_classes": "Basophil, Eosinophil, Erythroblast, IG, Lymphocyte, Monocyte, Neutrophil, Platelets",
-    "health": "90 (A)"
-  },
-  {
     "name": "Kavşak Trafiği Yaya, Bisikletli ve Araç Tespiti (5 Sınıf)",
     "slug": "kavsak-trafigi-yaya-bisikletli-ve-arac-tespiti-5-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/kavsak-trafigi-yaya-bisikletli-ve-arac-tespiti-5-sinif",
@@ -691,17 +702,6 @@
     "class_count": 5,
     "sample_classes": "bus, construction, cyclist, pedestrian, vehicle",
     "health": "100 (A)"
-  },
-  {
-    "name": "Kan Hücreleri Mikroskop Nesne Tespiti (8 Sınıf)",
-    "slug": "kan-hucreleri-mikroskop-nesne-tespiti-8-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/kan-hucreleri-mikroskop-nesne-tespiti-8-sinif",
-    "tasks": "image-segmentation",
-    "image_count": 9897,
-    "annotation_count": 10606,
-    "class_count": 8,
-    "sample_classes": "Basophil, Eosinophil, Erythroblast, IG, Lymphocyte, Monocyte, Neutrophil, Platelets",
-    "health": "90 (A)"
   },
   {
     "name": "Rüzgar Türbini Kanat Hasarı ve Yüzey Kusuru Tespiti (9 Sınıf)",
@@ -1603,17 +1603,6 @@
     "annotation_count": 9777,
     "class_count": 4,
     "sample_classes": "ballooning, fibrosis, inflammation, steatosis",
-    "health": "90 (A)"
-  },
-  {
-    "name": "İnşaat Sahası Ağır İş Makinesi ve Hafriyat Aracı Tespiti (8 Sınıf)",
-    "slug": "insaat-sahasi-agir-is-makinesi-ve-hafriyat-araci-tespiti-8-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/insaat-sahasi-agir-is-makinesi-ve-hafriyat-araci-tespiti-8-sinif",
-    "tasks": "object-detection",
-    "image_count": 3915,
-    "annotation_count": 5795,
-    "class_count": 8,
-    "sample_classes": "EXCAVATORS, Loader, Mixer Truck, PickUp, Truck, car, dump truck, wheel loader",
     "health": "90 (A)"
   },
   {
@@ -3495,6 +3484,17 @@
     "annotation_count": 134047,
     "class_count": 22,
     "sample_classes": "Button, Capacitor, Capacitor Jumper, Clock, Connector, Diode, EM, Electrolytic Capacitor, Ferrite Bead, IC",
+    "health": "100 (A)"
+  },
+  {
+    "name": "Endüstriyel Yüzey 4-Katlı Kusur Tespiti (1 Sınıf)",
+    "slug": "endustriyel-yuzey-4-katli-kusur-tespiti-1-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/endustriyel-yuzey-4-katli-kusur-tespiti-1-sinif",
+    "tasks": "object-detection",
+    "image_count": 670,
+    "annotation_count": 12025,
+    "class_count": 1,
+    "sample_classes": "4-fold defect",
     "health": "100 (A)"
   },
   {
