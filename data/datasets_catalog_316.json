@@ -693,6 +693,17 @@
     "health": "100 (A)"
   },
   {
+    "name": "Kan Hücreleri Mikroskop Nesne Tespiti (8 Sınıf)",
+    "slug": "kan-hucreleri-mikroskop-nesne-tespiti-8-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/kan-hucreleri-mikroskop-nesne-tespiti-8-sinif",
+    "tasks": "object-detection",
+    "image_count": 9897,
+    "annotation_count": 10606,
+    "class_count": 8,
+    "sample_classes": "Basophil, Eosinophil, Erythroblast, IG, Lymphocyte, Monocyte, Neutrophil, Platelets",
+    "health": "100 (A)"
+  },
+  {
     "name": "Kavşak Trafiği Yaya, Bisikletli ve Araç Tespiti (5 Sınıf)",
     "slug": "kavsak-trafigi-yaya-bisikletli-ve-arac-tespiti-5-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/kavsak-trafigi-yaya-bisikletli-ve-arac-tespiti-5-sinif",
@@ -1529,6 +1540,17 @@
     "health": "90 (A)"
   },
   {
+    "name": "thermal",
+    "slug": "thermal",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/thermal",
+    "tasks": "object-detection",
+    "image_count": 4288,
+    "annotation_count": 6372,
+    "class_count": 9,
+    "sample_classes": "- heat_detection - 2023-12-22 4-12pm, Humans, Pedestrian, camel, cat, cows, dog, human, person",
+    "health": "100 (A)"
+  },
+  {
     "name": "Muz Meyvesi Tespiti (1 Sınıf)",
     "slug": "muz-meyvesi-tespiti-1-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/muz-meyvesi-tespiti-1-sinif",
@@ -1771,6 +1793,17 @@
     "health": "100 (A)"
   },
   {
+    "name": "deer",
+    "slug": "deer",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/deer",
+    "tasks": "object-detection",
+    "image_count": 3447,
+    "annotation_count": 4216,
+    "class_count": 8,
+    "sample_classes": "0, Deer, Roe deer, deers, doe, elk, roedeer, waterdeer",
+    "health": "100 (A)"
+  },
+  {
     "name": "Gıda ve Yemek Porsiyon Tespiti (20 Sınıf)",
     "slug": "gida-ve-yemek-porsiyon-tespiti-20-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/gida-ve-yemek-porsiyon-tespiti-20-sinif",
@@ -1779,6 +1812,17 @@
     "annotation_count": 10095,
     "class_count": 20,
     "sample_classes": "Aguacate, Ahuyama, Arepa, Arroz, Arroz con Pollo, Carne res, Chicharron, Chorizo, Criolla, Ensalada",
+    "health": "100 (A)"
+  },
+  {
+    "name": "Warehouse barcode Detection",
+    "slug": "warehouse-barcode-detection",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/warehouse-barcode-detection",
+    "tasks": "object-detection",
+    "image_count": 3413,
+    "annotation_count": 19512,
+    "class_count": 3,
+    "sample_classes": "barcode, digit, qrcode",
     "health": "100 (A)"
   },
   {
@@ -2211,17 +2255,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "Gül ve Bitki Yaprağı Küllenme Hastalığı Segmentasyonu (3 Sınıf)",
-    "slug": "gul-ve-bitki-yapragi-kullenme-hastaligi-segmentasyonu-3-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/gul-ve-bitki-yapragi-kullenme-hastaligi-segmentasyonu-3-sinif",
-    "tasks": "image-segmentation",
-    "image_count": 2501,
-    "annotation_count": 10767,
-    "class_count": 3,
-    "sample_classes": "mildew, rose_P01, rose_R02",
-    "health": "90 (A)"
-  },
-  {
     "name": "Demiryolu Hattı, Katener Kablosu ve Sinyalizasyon Tespiti (4 Sınıf)",
     "slug": "demiryolu-hatti-katener-kablosu-ve-sinyalizasyon-tespiti-4-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/demiryolu-hatti-katener-kablosu-ve-sinyalizasyon-tespiti-4-sinif",
@@ -2420,6 +2453,17 @@
     "health": "90 (A)"
   },
   {
+    "name": "Karayolu Trafik Levhası ve Işığı Tespiti (21 Sınıf)",
+    "slug": "karayolu-trafik-levhasi-ve-isigi-tespiti-21-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/karayolu-trafik-levhasi-ve-isigi-tespiti-21-sinif",
+    "tasks": "object-detection",
+    "image_count": 2093,
+    "annotation_count": 2266,
+    "class_count": 21,
+    "sample_classes": "bus_stop, do_not_enter, do_not_stop, do_not_turn_l, do_not_turn_r, do_not_u_turn, enter_left_lane, green_light, left_right_lane, no_parking",
+    "health": "100 (A)"
+  },
+  {
     "name": "Domates Olgunluk Aşamaları ve Yüzey Kusurları Tespiti (7 Sınıf)",
     "slug": "domates-olgunluk-asamalari-ve-yuzey-kusurlari-tespiti-7-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/domates-olgunluk-asamalari-ve-yuzey-kusurlari-tespiti-7-sinif",
@@ -2497,6 +2541,17 @@
     "health": "90 (A)"
   },
   {
+    "name": "mushroom",
+    "slug": "mushroom",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/mushroom",
+    "tasks": "object-detection",
+    "image_count": 1861,
+    "annotation_count": 6463,
+    "class_count": 2,
+    "sample_classes": "edible, poisonous",
+    "health": "100 (A)"
+  },
+  {
     "name": "Basketbol Sahası, Pota, Top ve Oyuncu Tespiti (6 Sınıf)",
     "slug": "basketbol-sahasi-pota-top-ve-oyuncu-tespiti-6-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/basketbol-sahasi-pota-top-ve-oyuncu-tespiti-6-sinif",
@@ -2506,17 +2561,6 @@
     "class_count": 6,
     "sample_classes": "ball, basket, basketball, people, rim, score",
     "health": "90 (A)"
-  },
-  {
-    "name": "Bağ ve Üzüm Salkımı Hasat Noktası (Salkım, Toplama) Tespiti (2 Sınıf)",
-    "slug": "bag-ve-uzum-salkimi-hasat-noktasi-salkim-toplama-tespiti-2-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/bag-ve-uzum-salkimi-hasat-noktasi-salkim-toplama-tespiti-2-sinif",
-    "tasks": "object-detection",
-    "image_count": 1820,
-    "annotation_count": 7504,
-    "class_count": 2,
-    "sample_classes": "grape, picking",
-    "health": "100 (A)"
   },
   {
     "name": "Hava Görüntülerinden Üzüm Bağı Parsel Segmentasyonu (1 Sınıf)",
@@ -3487,17 +3531,6 @@
     "health": "100 (A)"
   },
   {
-    "name": "Endüstriyel Yüzey 4-Katlı Kusur Tespiti (1 Sınıf)",
-    "slug": "endustriyel-yuzey-4-katli-kusur-tespiti-1-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/endustriyel-yuzey-4-katli-kusur-tespiti-1-sinif",
-    "tasks": "object-detection",
-    "image_count": 670,
-    "annotation_count": 12025,
-    "class_count": 1,
-    "sample_classes": "4-fold defect",
-    "health": "100 (A)"
-  },
-  {
     "name": "Halo Infinite Oyun İçi Dost ve Düşman Karakter Tespiti (4 Sınıf)",
     "slug": "halo-infinite-oyun-ici-dost-ve-dusman-karakter-tespiti-4-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/halo-infinite-oyun-ici-dost-ve-dusman-karakter-tespiti-4-sinif",
@@ -4145,6 +4178,17 @@
     "class_count": 12,
     "sample_classes": "artefact, distal phalanges, fifth metacarpal bone, first metacarpal bone, fourth metacarpal bone, intermediate phalanges, proximal phalanges, radius, second metacarpal bone, soft tissue calcination",
     "health": "90 (A)"
+  },
+  {
+    "name": "Futbol Maçı Oyuncu, Hakem ve Top Tespiti (3 Sınıf)",
+    "slug": "futbol-maci-oyuncu-hakem-ve-top-tespiti-3-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/futbol-maci-oyuncu-hakem-ve-top-tespiti-3-sinif",
+    "tasks": "object-detection",
+    "image_count": 163,
+    "annotation_count": 2003,
+    "class_count": 3,
+    "sample_classes": "football, player, referee",
+    "health": "100 (A)"
   },
   {
     "name": "Endüstriyel İkincil Güvenlik Zinciri Tespiti (1 Sınıf)",
