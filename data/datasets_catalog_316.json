@@ -693,6 +693,17 @@
     "health": "100 (A)"
   },
   {
+    "name": "Kan Hücreleri Mikroskop Nesne Tespiti (8 Sınıf)",
+    "slug": "kan-hucreleri-mikroskop-nesne-tespiti-8-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/kan-hucreleri-mikroskop-nesne-tespiti-8-sinif",
+    "tasks": "object-detection",
+    "image_count": 9897,
+    "annotation_count": 10606,
+    "class_count": 8,
+    "sample_classes": "Basophil, Eosinophil, Erythroblast, IG, Lymphocyte, Monocyte, Neutrophil, Platelets",
+    "health": "100 (A)"
+  },
+  {
     "name": "Kavşak Trafiği Yaya, Bisikletli ve Araç Tespiti (5 Sınıf)",
     "slug": "kavsak-trafigi-yaya-bisikletli-ve-arac-tespiti-5-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/kavsak-trafigi-yaya-bisikletli-ve-arac-tespiti-5-sinif",
@@ -1353,17 +1364,6 @@
     "health": "100 (A)"
   },
   {
-    "name": "Otoyol ve Açık Alan Genel Nesne Tespiti (5 Sınıf)",
-    "slug": "otoyol-ve-acik-alan-genel-nesne-tespiti-5-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/otoyol-ve-acik-alan-genel-nesne-tespiti-5-sinif",
-    "tasks": "object-detection",
-    "image_count": 4900,
-    "annotation_count": 21200,
-    "class_count": 5,
-    "sample_classes": "aeroplane, background, bicycle, bird, object",
-    "health": "100 (A)"
-  },
-  {
     "name": "Tarımsal Ürün, Sebze ve Meyve Çeşitleri Tespiti (54 Sınıf)",
     "slug": "tarimsal-urun-sebze-ve-meyve-cesitleri-tespiti-54-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/tarimsal-urun-sebze-ve-meyve-cesitleri-tespiti-54-sinif",
@@ -1837,17 +1837,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "İç Mekan Ev ve Ofis Mobilyaları Tespiti (8 Sınıf)",
-    "slug": "ic-mekan-ev-ve-ofis-mobilyalari-tespiti-8-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/ic-mekan-ev-ve-ofis-mobilyalari-tespiti-8-sinif",
-    "tasks": "object-detection",
-    "image_count": 3140,
-    "annotation_count": 3696,
-    "class_count": 8,
-    "sample_classes": "bed, bookcase, bookshelf, chair, door, sofa, table, wardrobe",
-    "health": "90 (A)"
-  },
-  {
     "name": "İş Güvenliği KKD, Merdiven ve Düşme Olayı Tespiti (14 Sınıf)",
     "slug": "is-guvenligi-kkd-merdiven-ve-dusme-olayi-tespiti-14-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/is-guvenligi-kkd-merdiven-ve-dusme-olayi-tespiti-14-sinif",
@@ -1901,6 +1890,17 @@
     "class_count": 16,
     "sample_classes": "Apple USB Cable, Blender, Computer Case, Keyboard, Laptop, Light Bulb, Microusb Cable, Mobile, Monitor, Mouse",
     "health": "90 (A)"
+  },
+  {
+    "name": "Cerrahi Alet ve Ameliyathane Ekipmanı Tespiti (4 Sınıf)",
+    "slug": "cerrahi-alet-ve-ameliyathane-ekipmani-tespiti-4-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/cerrahi-alet-ve-ameliyathane-ekipmani-tespiti-4-sinif",
+    "tasks": "object-detection",
+    "image_count": 3004,
+    "annotation_count": 4196,
+    "class_count": 4,
+    "sample_classes": "0- Scalpel, 1- Straight Dissection Clamp, 2- Straight Mayo Scissor, 3- Curved Mayo Scissor",
+    "health": "100 (A)"
   },
   {
     "name": "Cerrahi Alet ve Ameliyathane Ekipmanı Tespiti (4 Sınıf)",
@@ -3124,17 +3124,6 @@
     "health": "100 (A)"
   },
   {
-    "name": "Çiftlik ve Kırsal Alan Hayvanları Tespiti (10 Sınıf)",
-    "slug": "ciftlik-ve-kirsal-alan-hayvanlari-tespiti-10-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/ciftlik-ve-kirsal-alan-hayvanlari-tespiti-10-sinif",
-    "tasks": "object-detection",
-    "image_count": 1000,
-    "annotation_count": 1589,
-    "class_count": 10,
-    "sample_classes": "cat, chicken, cow, dog, fox, goat, horse, person, racoon, skunk",
-    "health": "90 (A)"
-  },
-  {
     "name": "Sentetik Trafik Araba, Motosiklet ve Yaya Tespiti (3 Sınıf)",
     "slug": "sentetik-trafik-araba-motosiklet-ve-yaya-tespiti-3-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/sentetik-trafik-araba-motosiklet-ve-yaya-tespiti-3-sinif",
@@ -3143,6 +3132,17 @@
     "annotation_count": 2851,
     "class_count": 3,
     "sample_classes": "araba, motosiklet, yaya",
+    "health": "90 (A)"
+  },
+  {
+    "name": "Çiftlik ve Kırsal Alan Hayvanları Tespiti (10 Sınıf)",
+    "slug": "ciftlik-ve-kirsal-alan-hayvanlari-tespiti-10-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/ciftlik-ve-kirsal-alan-hayvanlari-tespiti-10-sinif",
+    "tasks": "object-detection",
+    "image_count": 1000,
+    "annotation_count": 1589,
+    "class_count": 10,
+    "sample_classes": "cat, chicken, cow, dog, fox, goat, horse, person, racoon, skunk",
     "health": "90 (A)"
   },
   {
