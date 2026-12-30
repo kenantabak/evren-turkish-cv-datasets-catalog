@@ -572,17 +572,6 @@
     "health": "100 (A)"
   },
   {
-    "name": "Elma Yaprağı Hastalıkları ve Pas Lekesi Tespiti — Plant Pathology (3 Sınıf)",
-    "slug": "elma-yapragi-hastaliklari-ve-pas-lekesi-tespiti-plant-pathology-3-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/elma-yapragi-hastaliklari-ve-pas-lekesi-tespiti-plant-pathology-3-sinif",
-    "tasks": "object-detection",
-    "image_count": 10921,
-    "annotation_count": 22598,
-    "class_count": 3,
-    "sample_classes": "frog-eye-leaf-spot, healthy, rust",
-    "health": "100 (A)"
-  },
-  {
     "name": "Tıbbi Röntgen Görüntüleme Bulgu Tespiti (14 Sınıf)",
     "slug": "tibbi-rontgen-goruntuleme-bulgu-tespiti-14-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/tibbi-rontgen-goruntuleme-bulgu-tespiti-14-sinif",
@@ -1133,17 +1122,6 @@
     "health": "100 (A)"
   },
   {
-    "name": "Geniş Ölçekli Kuş Tespiti (1 Sınıf)",
-    "slug": "genis-olcekli-kus-tespiti-1-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/genis-olcekli-kus-tespiti-1-sinif",
-    "tasks": "object-detection",
-    "image_count": 6309,
-    "annotation_count": 15060,
-    "class_count": 1,
-    "sample_classes": "BIRD",
-    "health": "100 (A)"
-  },
-  {
     "name": "Elektronik Cihaz ve Bileşen Tespiti (7 Sınıf)",
     "slug": "elektronik-cihaz-ve-bilesen-tespiti-7-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/elektronik-cihaz-ve-bilesen-tespiti-7-sinif",
@@ -1229,6 +1207,17 @@
     "annotation_count": 9217,
     "class_count": 2,
     "sample_classes": "fire, smoke",
+    "health": "100 (A)"
+  },
+  {
+    "name": "Denizcilik ve Liman Güvenliği Gemi Türleri Tespiti (6 Sınıf)",
+    "slug": "denizcilik-ve-liman-guvenligi-gemi-turleri-tespiti-6-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/denizcilik-ve-liman-guvenligi-gemi-turleri-tespiti-6-sinif",
+    "tasks": "object-detection",
+    "image_count": 5401,
+    "annotation_count": 7389,
+    "class_count": 6,
+    "sample_classes": "Cargo_Ship, Destroyer, Fishing-boats, Frigate, battelship, corvette",
     "health": "100 (A)"
   },
   {
@@ -3157,6 +3146,17 @@
     "health": "100 (A)"
   },
   {
+    "name": "Pirinç ve Tahıl Zararlısı Böcek Türleri Tespiti (10 Sınıf)",
+    "slug": "pirinc-ve-tahil-zararlisi-bocek-turleri-tespiti-10-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/pirinc-ve-tahil-zararlisi-bocek-turleri-tespiti-10-sinif",
+    "tasks": "object-detection",
+    "image_count": 995,
+    "annotation_count": 1011,
+    "class_count": 10,
+    "sample_classes": "army worm, legume blister beetle, red spider, rice gall midge, rice leaf roller, rice leafhopper, rice water weevil, wheat phloeothrips, white backed plant hopper, yellow rice borer",
+    "health": "100 (A)"
+  },
+  {
     "name": "Otopark Alanı Doluluk ve Boş Park Yeri Tespiti (2 Sınıf)",
     "slug": "otopark-alani-doluluk-ve-bos-park-yeri-tespiti-2-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/otopark-alani-doluluk-ve-bos-park-yeri-tespiti-2-sinif",
@@ -3542,6 +3542,17 @@
     "health": "90 (A)"
   },
   {
+    "name": "Faz-Kontrast Mikroskopi L929 Hücre Tespiti — L929-PhC (6 Sınıf)",
+    "slug": "faz-kontrast-mikroskopi-l929-hucre-tespiti-l929-phc-6-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/faz-kontrast-mikroskopi-l929-hucre-tespiti-l929-phc-6-sinif",
+    "tasks": "object-detection",
+    "image_count": 626,
+    "annotation_count": 26765,
+    "class_count": 6,
+    "sample_classes": "cell, cell in division, dead cell, multi-nuclei cell, partially out of bounds cell, undilated cell",
+    "health": "100 (A)"
+  },
+  {
     "name": "Sosyal Medya Profil Bilgi Kartı Alanı Tespiti (1 Sınıf)",
     "slug": "sosyal-medya-profil-bilgi-karti-alani-tespiti-1-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/sosyal-medya-profil-bilgi-karti-alani-tespiti-1-sinif",
@@ -3914,17 +3925,6 @@
     "class_count": 1,
     "sample_classes": "Mitosis",
     "health": "90 (A)"
-  },
-  {
-    "name": "Masaüstü Bilgisayar Monitör, Klavye ve Fare Tespiti (3 Sınıf)",
-    "slug": "masaustu-bilgisayar-monitor-klavye-ve-fare-tespiti-3-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/masaustu-bilgisayar-monitor-klavye-ve-fare-tespiti-3-sinif",
-    "tasks": "object-detection",
-    "image_count": 300,
-    "annotation_count": 429,
-    "class_count": 3,
-    "sample_classes": "keyboard, monitor, mouse",
-    "health": "100 (A)"
   },
   {
     "name": "Perakende Satış Fişi Tarih, Firma ve Tutar Alanı Tespiti (6 Sınıf)",
