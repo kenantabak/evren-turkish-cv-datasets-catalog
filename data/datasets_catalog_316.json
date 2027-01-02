@@ -22,17 +22,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "CCTV ve Çevre Nesne Tespiti (36 Sınıf)",
-    "slug": "cctv-ve-cevre-nesne-tespiti-36-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/cctv-ve-cevre-nesne-tespiti-36-sinif",
-    "tasks": "object-detection",
-    "image_count": 104726,
-    "annotation_count": 524798,
-    "class_count": 36,
-    "sample_classes": "airplane, backpack, bear, bicycle, bird, bus, cake, car, cat, cell phone",
-    "health": "100 (A)"
-  },
-  {
     "name": "Lojistik, Depo ve İş Güvenliği Nesne Tespiti (20 Sınıf)",
     "slug": "lojistik-depo-ve-is-guvenligi-nesne-tespiti-20-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/lojistik-depo-ve-is-guvenligi-nesne-tespiti-20-sinif",
@@ -206,6 +195,17 @@
     "annotation_count": 25404,
     "class_count": 5,
     "sample_classes": "etc, fishing boat, merchant ship, people, warship",
+    "health": "100 (A)"
+  },
+  {
+    "name": "Kamyon ve Ağır Vasıta Tespiti (1 Sınıf)",
+    "slug": "kamyon-ve-agir-vasita-tespiti-1-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/kamyon-ve-agir-vasita-tespiti-1-sinif",
+    "tasks": "object-detection",
+    "image_count": 19000,
+    "annotation_count": 29853,
+    "class_count": 1,
+    "sample_classes": "truck",
     "health": "100 (A)"
   },
   {
@@ -449,17 +449,6 @@
     "class_count": 2,
     "sample_classes": "level0, level2",
     "health": "100 (A)"
-  },
-  {
-    "name": "Otopark Doluluk ve Park Yeri Tespiti (2 Sınıf)",
-    "slug": "otopark-doluluk-ve-park-yeri-tespiti-2-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/otopark-doluluk-ve-park-yeri-tespiti-2-sinif",
-    "tasks": "object-detection",
-    "image_count": 12415,
-    "annotation_count": 711756,
-    "class_count": 2,
-    "sample_classes": "space-empty, space-occupied",
-    "health": "90 (A)"
   },
   {
     "name": "Birinci Şahıs Bakış Açısı El Tespiti (1 Sınıf)",
@@ -935,6 +924,17 @@
     "health": "100 (A)"
   },
   {
+    "name": "Su Altı Deniz Canlıları ve Ekosistem Tespiti (5 Sınıf)",
+    "slug": "su-alti-deniz-canlilari-ve-ekosistem-tespiti-5-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/su-alti-deniz-canlilari-ve-ekosistem-tespiti-5-sinif",
+    "tasks": "object-detection",
+    "image_count": 7600,
+    "annotation_count": 52684,
+    "class_count": 5,
+    "sample_classes": "echinus, holothurian, scallop, starfish, waterweeds",
+    "health": "100 (A)"
+  },
+  {
     "name": "Bal Arısı, Yaban Arısı ve Eşek Arısı Türleri Tespiti (12 Sınıf)",
     "slug": "bal-arisi-yaban-arisi-ve-esek-arisi-turleri-tespiti-12-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/bal-arisi-yaban-arisi-ve-esek-arisi-turleri-tespiti-12-sinif",
@@ -943,6 +943,17 @@
     "annotation_count": 7876,
     "class_count": 12,
     "sample_classes": "Apis_andreniformis, Apis_cerena, Apis_florea, Apis_mellifera, Cicada_killer, Dolichovespula_sylvestris, Polistes_canadensis, Polistes_fuscatus, Sceliphron_caementarium, Vespa_crabro",
+    "health": "100 (A)"
+  },
+  {
+    "name": "Otonom Mobil Robot ve Endüstriyel Robot Tespiti (8 Sınıf)",
+    "slug": "otonom-mobil-robot-ve-endustriyel-robot-tespiti-8-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/otonom-mobil-robot-ve-endustriyel-robot-tespiti-8-sinif",
+    "tasks": "object-detection",
+    "image_count": 7562,
+    "annotation_count": 13206,
+    "class_count": 8,
+    "sample_classes": "banana, car, clock, cup, horse, plant, teddy, zebra",
     "health": "100 (A)"
   },
   {
@@ -1419,6 +1430,17 @@
     "health": "100 (A)"
   },
   {
+    "name": "Şarap Şişesi Etiketi Bilgi Alanları Tespiti (12 Sınıf)",
+    "slug": "sarap-sisesi-etiketi-bilgi-alanlari-tespiti-12-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/sarap-sisesi-etiketi-bilgi-alanlari-tespiti-12-sinif",
+    "tasks": "object-detection",
+    "image_count": 4643,
+    "annotation_count": 25034,
+    "class_count": 12,
+    "sample_classes": "AlcoholPercentage, Appellation AOC DOC AVARegion, Appellation QualityLevel, CountryCountry, Distinct Logo, Established YearYear, Maker-Name, Organic, Sustainable, Sweetness-Brut-Sec",
+    "health": "100 (A)"
+  },
+  {
     "name": "Yol Altyapısı Rögar Kapağı Sağlamlık ve Hasar Tespiti (5 Sınıf)",
     "slug": "yol-altyapisi-rogar-kapagi-saglamlik-ve-hasar-tespiti-5-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/yol-altyapisi-rogar-kapagi-saglamlik-ve-hasar-tespiti-5-sinif",
@@ -1559,17 +1581,6 @@
     "annotation_count": 306494,
     "class_count": 1,
     "sample_classes": "qdkasa",
-    "health": "90 (A)"
-  },
-  {
-    "name": "Karaciğer Histopatoloji Hastalık Bulguları Tespiti (4 Sınıf)",
-    "slug": "karaciger-histopatoloji-hastalik-bulgulari-tespiti-4-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/karaciger-histopatoloji-hastalik-bulgulari-tespiti-4-sinif",
-    "tasks": "object-detection",
-    "image_count": 3976,
-    "annotation_count": 9777,
-    "class_count": 4,
-    "sample_classes": "ballooning, fibrosis, inflammation, steatosis",
     "health": "90 (A)"
   },
   {
@@ -2175,17 +2186,6 @@
     "annotation_count": 7100,
     "class_count": 16,
     "sample_classes": "bus, car, motorbike, person, speed_limit_100, speed_limit_120, speed_limit_20, speed_limit_30, speed_limit_40, speed_limit_50",
-    "health": "90 (A)"
-  },
-  {
-    "name": "Yaban Hayatı ve Vahşi Hayvan Tespiti (6 Sınıf)",
-    "slug": "yaban-hayati-ve-vahsi-hayvan-tespiti-6-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/yaban-hayati-ve-vahsi-hayvan-tespiti-6-sinif",
-    "tasks": "object-detection",
-    "image_count": 2510,
-    "annotation_count": 3512,
-    "class_count": 6,
-    "sample_classes": "Person, cheetah, chimpanzee, elephants, orang utan, rhino",
     "health": "90 (A)"
   },
   {
@@ -3245,17 +3245,6 @@
     "health": "90 (A)"
   },
   {
-    "name": "Hava ve Uydu Görüntülerinden Petrol Kuyusu Tespiti (1 Sınıf)",
-    "slug": "hava-ve-uydu-goruntulerinden-petrol-kuyusu-tespiti-1-sinif",
-    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/hava-ve-uydu-goruntulerinden-petrol-kuyusu-tespiti-1-sinif",
-    "tasks": "object-detection",
-    "image_count": 850,
-    "annotation_count": 541,
-    "class_count": 1,
-    "sample_classes": "oil_well",
-    "health": "90 (A)"
-  },
-  {
     "name": "Mobil Vatandaş Bilimi Çok Sınıflı Atık Tespiti (22 Sınıf)",
     "slug": "mobil-vatandas-bilimi-cok-sinifli-atik-tespiti-22-sinif",
     "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/mobil-vatandas-bilimi-cok-sinifli-atik-tespiti-22-sinif",
@@ -3265,6 +3254,17 @@
     "class_count": 22,
     "sample_classes": "food_bottle_hdpe, food_bottle_pet, food_cup_pp-ps, food_jar_hdpe, food_jar_pet, food_lid_pp-ps, food_mesh_pe-pp, food_packet_pp, food_plate_ps, food_tray_pet",
     "health": "100 (A)"
+  },
+  {
+    "name": "Hava ve Uydu Görüntülerinden Petrol Kuyusu Tespiti (1 Sınıf)",
+    "slug": "hava-ve-uydu-goruntulerinden-petrol-kuyusu-tespiti-1-sinif",
+    "evren_url": "https://evren.ssyz.org.tr/datasets/u19979974710e/hava-ve-uydu-goruntulerinden-petrol-kuyusu-tespiti-1-sinif",
+    "tasks": "object-detection",
+    "image_count": 850,
+    "annotation_count": 541,
+    "class_count": 1,
+    "sample_classes": "oil_well",
+    "health": "90 (A)"
   },
   {
     "name": "Otopark Doluluk ve Boş Park Yeri Tespiti (2 Sınıf)",
